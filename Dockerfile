@@ -1,7 +1,7 @@
 # Reusable native-musl V production builder.
 FROM alpine:3.24
 
-ARG V_REF=0.5.2
+ARG V_REF=master
 ARG OPENSSL_VERSION=3.5.9
 ARG PG_VERSION=18.7
 
