@@ -10,12 +10,12 @@ A small V demo that queries a PostgreSQL database with the `db.pg` module and pr
 ## 1. Build the builder image
 
 ```sh
-./build.sh
+./build-docker-image.sh
 ```
 
 This builds `vbuilder:alpine3.24`, an Alpine 3.24 image with V, static OpenSSL 3.5, and static libpq 18. The image's build arguments are:
 
-- `V_REF`: V git ref to build (set to `master` in `build.sh`)
+- `V_REF`: V git ref to build (set to `master` in `build-docker-image.sh`)
 - `OPENSSL_VERSION`, `PG_VERSION`: library versions (see `Dockerfile`)
 
 The image build fails if V cannot produce a static libpq binary.
